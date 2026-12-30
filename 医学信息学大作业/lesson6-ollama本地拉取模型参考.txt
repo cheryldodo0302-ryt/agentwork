@@ -1,0 +1,10 @@
+在cmd命令行分别运行：
+
+// 安装千问2.5 3B
+ollama run modelscope.cn/Qwen/Qwen2.5-3B-Instruct-GGUF
+
+// 安装千问2.5 1.5B
+ollama run modelscope.cn/Qwen/Qwen2.5-1.5B-Instruct-GGUF
+
+// 安装千问嵌入模型 0.6B
+ollama run modelscope.cn/Qwen/Qwen3-Embedding-0.6B-GGUF

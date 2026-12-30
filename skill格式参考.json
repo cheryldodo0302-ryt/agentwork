@@ -1,0 +1,6 @@
+{
+  "name": "bio",
+  "description": "查询人类基因的参考序列（NCBI），返回 FASTA 头 + 序列片段 + 总长。",
+  "type": "mcp",
+  "command": ["python", "-m", "server"]
+}

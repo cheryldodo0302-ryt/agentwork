@@ -1,0 +1,14 @@
+# 第 8 次课（2026-12-23）· 提示词编程大作业：带界面的 Agent 客户端
+# 安装：pip install -r requirements.txt
+gradio>=6.0         # 对话框界面（ChatInterface；6.x 已移除 type 参数，勿加 type="messages"）
+openai>=1.30        # 智谱 GLM / Ollama 的 OpenAI 兼容接口（已在 3.58.0 验证）
+requests            # NCBI E-utilities 生信查询
+numpy               # RAG 检索、数字识别
+scikit-learn        # classify（TF-IDF+SVM）、digit（手写数字 MLP，自带 load_digits）
+Pillow              # 图像读取/缩放
+mcp>=1.0,<2.0       # MCP 官方 SDK（三个 skill 的 server 用 FastMCP）
+                    # ⚠️ 务必 <2：mcp 2.x 把 FastMCP 改名成 MCPServer，本项目的 v1 代码不兼容
+
+# 说明：
+# - 数字识别用 sklearn 自带的 load_digits（8×8 手写数字），无需下载 MNIST、无需 torch。
+# - 客户端侧用 demo/mcp_stdio.py 手写同步 JSON-RPC，不依赖 mcp SDK 的异步 client。

@@ -1,0 +1,5 @@
+// github官方
+https://github.com/ollama/ollama/releases
+
+// 中文镜像站
+https://ollamacn.github.io/
